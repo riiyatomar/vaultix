@@ -1,0 +1,318 @@
+2026-03-08 19:13:30 | INFO     | app.main:lifespan:41 | 🚀 SecureVault API v1.0.0 starting up
+2026-03-08 19:13:30 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-08 19:17:54 | INFO     | app.main:lifespan:41 | 🚀 SecureVault API v1.0.0 starting up
+2026-03-08 19:17:54 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-08 19:21:21 | INFO     | app.services.scheduler_service:stop_scheduler:64 | APScheduler shut down
+2026-03-08 19:21:21 | INFO     | app.main:lifespan:46 | 🛑 SecureVault API shutting down
+2026-03-08 19:21:24 | INFO     | app.main:lifespan:41 | 🚀 SecureVault API v1.0.0 starting up
+2026-03-08 19:21:24 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-08 19:21:46 | INFO     | app.main:lifespan:41 | 🚀 SecureVault API v1.0.0 starting up
+2026-03-08 19:21:46 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-08 19:24:14 | INFO     | app.services.scheduler_service:stop_scheduler:64 | APScheduler shut down
+2026-03-08 19:24:14 | INFO     | app.main:lifespan:46 | 🛑 SecureVault API shutting down
+2026-03-08 19:24:18 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-08 19:24:18 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-08 19:24:20 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-08 19:24:20 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-08 19:24:23 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-08 19:24:23 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-08 19:24:25 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-08 19:24:25 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-08 19:24:28 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-08 19:24:28 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-08 19:24:30 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-08 19:24:30 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-08 19:24:32 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-08 19:24:32 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-08 19:30:08 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-08 19:30:08 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-08 19:33:09 | INFO     | app.services.file_service:encrypt_and_store:47 | PDF password protected: nda_agreement.pdf
+2026-03-08 19:33:10 | INFO     | app.services.file_service:encrypt_and_store:84 | Encrypted and stored: cfa5f75d-6aaa-4675-8309-961f2d83ad17 (nda_agreement.pdf)
+2026-03-08 19:33:30 | INFO     | app.services.file_service:encrypt_and_store:47 | PDF password protected: nda_agreement.pdf
+2026-03-08 19:33:32 | INFO     | app.services.file_service:encrypt_and_store:84 | Encrypted and stored: a743c632-5334-4332-be65-f60286d9d53f (nda_agreement.pdf)
+2026-03-08 19:36:33 | INFO     | app.services.file_service:encrypt_and_store:47 | PDF password protected: nda_agreement.pdf
+2026-03-08 19:36:35 | INFO     | app.services.file_service:encrypt_and_store:84 | Encrypted and stored: 972c8eb8-680a-4858-8029-7080f23c24a1 (nda_agreement.pdf)
+2026-03-08 19:37:43 | INFO     | app.services.file_service:decrypt_and_return:147 | Decrypted and served: 972c8eb8-680a-4858-8029-7080f23c24a1
+2026-03-08 19:47:26 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-08 19:47:26 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-08 19:48:09 | INFO     | app.services.scheduler_service:stop_scheduler:64 | APScheduler shut down
+2026-03-08 19:48:09 | INFO     | app.main:lifespan:46 | 🛑 Vaultix shutting down
+2026-03-08 19:48:12 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-08 19:48:12 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-08 19:48:26 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: cfa5f75d-6aaa-4675-8309-961f2d83ad17 (nda_agreement.pdf)
+2026-03-08 19:49:12 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: a743c632-5334-4332-be65-f60286d9d53f (nda_agreement.pdf)
+2026-03-08 19:50:59 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-08 19:50:59 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-08 19:51:38 | INFO     | app.services.file_service:encrypt_and_store:47 | PDF password protected: nda_agreement.pdf
+2026-03-08 19:51:39 | INFO     | app.services.file_service:encrypt_and_store:84 | Encrypted and stored: 469d08ca-a0d5-4eb1-ba43-d050b0f9d259 (nda_agreement.pdf)
+2026-03-08 19:51:44 | INFO     | app.services.file_service:decrypt_and_return:147 | Decrypted and served: 972c8eb8-680a-4858-8029-7080f23c24a1
+2026-03-08 19:51:59 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 972c8eb8-680a-4858-8029-7080f23c24a1 (nda_agreement.pdf)
+2026-03-08 19:54:55 | INFO     | app.services.file_service:encrypt_and_store:84 | Encrypted and stored: f7f09734-c067-45ab-b886-26d5ddf9ab9f (ex6 (1).jpeg)
+2026-03-08 19:55:22 | INFO     | app.services.file_service:decrypt_and_return:147 | Decrypted and served: f7f09734-c067-45ab-b886-26d5ddf9ab9f
+2026-03-08 20:06:59 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 469d08ca-a0d5-4eb1-ba43-d050b0f9d259 (nda_agreement.pdf)
+2026-03-08 20:09:59 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: f7f09734-c067-45ab-b886-26d5ddf9ab9f (ex6 (1).jpeg)
+2026-03-08 20:24:14 | INFO     | app.services.file_service:encrypt_and_store:47 | PDF password protected: qnaforpdftesting (1).pdf
+2026-03-08 20:24:15 | INFO     | app.services.file_service:encrypt_and_store:84 | Encrypted and stored: b52a2964-c4df-4fe9-b35a-daa88a7b9c70 (qnaforpdftesting (1).pdf)
+2026-03-08 20:24:52 | INFO     | app.services.file_service:decrypt_and_return:147 | Decrypted and served: b52a2964-c4df-4fe9-b35a-daa88a7b9c70
+2026-03-08 20:37:02 | INFO     | app.services.file_service:encrypt_and_store:47 | PDF password protected: qnaforpdftesting (1).pdf
+2026-03-08 20:37:04 | INFO     | app.services.file_service:encrypt_and_store:84 | Encrypted and stored: 1ac8da85-4345-4f81-9ceb-bf8d196801a7 (qnaforpdftesting (1).pdf)
+2026-03-08 20:37:19 | INFO     | app.services.file_service:decrypt_and_return:147 | Decrypted and served: 1ac8da85-4345-4f81-9ceb-bf8d196801a7
+2026-03-08 20:39:59 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: b52a2964-c4df-4fe9-b35a-daa88a7b9c70 (qnaforpdftesting (1).pdf)
+2026-03-09 00:40:03 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-09 00:40:03 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-09 00:41:03 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 1ac8da85-4345-4f81-9ceb-bf8d196801a7 (qnaforpdftesting (1).pdf)
+2026-03-09 00:46:16 | INFO     | app.services.file_service:encrypt_and_store:47 | PDF password protected: qnaforpdftesting (1).pdf
+2026-03-09 00:46:17 | INFO     | app.services.file_service:encrypt_and_store:84 | Encrypted and stored: 605c195b-3bdd-4a5e-93e6-cf44ab66eca2 (qnaforpdftesting (1).pdf)
+2026-03-09 00:46:31 | INFO     | app.services.file_service:encrypt_and_store:84 | Encrypted and stored: 72f943b7-278b-4349-9054-126dc63faf35 (ex7.jpeg)
+2026-03-09 00:46:52 | INFO     | app.services.file_service:decrypt_and_return:147 | Decrypted and served: 72f943b7-278b-4349-9054-126dc63faf35
+2026-03-09 00:47:28 | INFO     | app.services.file_service:encrypt_and_store:84 | Encrypted and stored: 386ae95f-5037-46d6-9bb6-3e235e76b9b3 (ex7.jpeg)
+2026-03-09 00:47:45 | INFO     | app.services.file_service:decrypt_and_return:147 | Decrypted and served: 386ae95f-5037-46d6-9bb6-3e235e76b9b3
+2026-03-09 00:53:55 | INFO     | app.services.file_service:encrypt_and_store:47 | PDF password protected: sample_legal_agreement_test.pdf
+2026-03-09 00:53:56 | INFO     | app.services.file_service:encrypt_and_store:84 | Encrypted and stored: 09c9359a-49d2-4e99-b7cd-a291df64c381 (sample_legal_agreement_test.pdf)
+2026-03-09 00:54:11 | INFO     | app.services.file_service:decrypt_and_return:147 | Decrypted and served: 09c9359a-49d2-4e99-b7cd-a291df64c381
+2026-03-09 00:54:54 | INFO     | app.services.scheduler_service:stop_scheduler:64 | APScheduler shut down
+2026-03-09 00:54:54 | INFO     | app.main:lifespan:46 | 🛑 Vaultix shutting down
+2026-03-09 00:54:58 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-09 00:54:58 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-09 00:55:58 | INFO     | app.services.scheduler_service:stop_scheduler:64 | APScheduler shut down
+2026-03-09 00:55:58 | INFO     | app.main:lifespan:46 | 🛑 Vaultix shutting down
+2026-03-09 00:56:00 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-09 00:56:00 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-09 00:56:01 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-09 00:56:01 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-09 00:57:01 | INFO     | app.services.scheduler_service:stop_scheduler:64 | APScheduler shut down
+2026-03-09 00:57:01 | INFO     | app.main:lifespan:46 | 🛑 Vaultix shutting down
+2026-03-09 00:57:03 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-09 00:57:03 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-09 00:57:24 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-09 00:57:24 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-09 01:04:45 | INFO     | app.services.file_service:encrypt_and_store:55 | Image wrapped in password-protected ZIP: ex6 (1).jpeg
+2026-03-09 01:04:46 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: 403ee824-0cf1-4c23-a91a-3fb962d5adaa (ex6 (1).jpeg)
+2026-03-09 01:05:11 | INFO     | app.services.file_service:encrypt_and_store:55 | Image wrapped in password-protected ZIP: ex6 (1).jpeg
+2026-03-09 01:05:12 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: 8926cd3d-457d-499e-a038-8de848f04f4a (ex6 (1).jpeg)
+2026-03-09 01:05:12 | INFO     | app.services.scheduler_service:stop_scheduler:64 | APScheduler shut down
+2026-03-09 01:05:12 | INFO     | app.main:lifespan:46 | 🛑 Vaultix shutting down
+2026-03-09 01:05:13 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-09 01:05:13 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-09 01:07:22 | INFO     | app.services.scheduler_service:stop_scheduler:64 | APScheduler shut down
+2026-03-09 01:07:22 | INFO     | app.main:lifespan:46 | 🛑 Vaultix shutting down
+2026-03-09 01:07:24 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-09 01:07:24 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-09 01:08:03 | INFO     | app.services.file_service:encrypt_and_store:55 | Image wrapped in password-protected ZIP: ex10.jpeg
+2026-03-09 01:08:03 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: 115a0e6c-4567-4210-bc64-ec40f558d2f8 (ex10.jpeg)
+2026-03-09 01:08:21 | INFO     | app.services.file_service:encrypt_and_store:55 | Image wrapped in password-protected ZIP: ex10.jpeg
+2026-03-09 01:08:21 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: 494e2f41-7df8-4989-b076-de7d91263390 (ex10.jpeg)
+2026-03-09 01:11:52 | INFO     | app.services.file_service:encrypt_and_store:55 | Image wrapped in password-protected ZIP: ex10.jpeg
+2026-03-09 01:11:52 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: 208da42e-4a6f-45c7-9793-99bd8236e59a (ex10.jpeg)
+2026-03-09 01:14:06 | INFO     | app.services.scheduler_service:stop_scheduler:64 | APScheduler shut down
+2026-03-09 01:14:06 | INFO     | app.main:lifespan:46 | 🛑 Vaultix shutting down
+2026-03-09 01:14:08 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-09 01:14:08 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-09 01:14:58 | INFO     | app.services.scheduler_service:stop_scheduler:64 | APScheduler shut down
+2026-03-09 01:14:58 | INFO     | app.main:lifespan:46 | 🛑 Vaultix shutting down
+2026-03-09 01:14:59 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-09 01:14:59 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-09 01:15:06 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: 208da42e-4a6f-45c7-9793-99bd8236e59a
+2026-03-09 01:15:11 | INFO     | app.services.file_service:encrypt_and_store:55 | Image wrapped in password-protected ZIP: ex10.jpeg
+2026-03-09 01:15:11 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: c1b88b2e-3009-4d6a-92f1-847dcc85898c (ex10.jpeg)
+2026-03-09 01:15:25 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: c1b88b2e-3009-4d6a-92f1-847dcc85898c
+2026-03-09 01:15:36 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: c1b88b2e-3009-4d6a-92f1-847dcc85898c
+2026-03-09 01:15:48 | INFO     | app.services.file_service:encrypt_and_store:48 | PDF password protected: qnaforpdftesting (1).pdf
+2026-03-09 01:15:48 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: 47d99d42-7ee5-4d3f-9960-428cfefac6bd (qnaforpdftesting (1).pdf)
+2026-03-09 01:16:03 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: 47d99d42-7ee5-4d3f-9960-428cfefac6bd
+2026-03-09 01:16:05 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: 47d99d42-7ee5-4d3f-9960-428cfefac6bd
+2026-03-09 01:17:03 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: 47d99d42-7ee5-4d3f-9960-428cfefac6bd
+2026-03-09 01:17:35 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: 47d99d42-7ee5-4d3f-9960-428cfefac6bd
+2026-03-09 01:19:59 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 403ee824-0cf1-4c23-a91a-3fb962d5adaa (ex6 (1).jpeg)
+2026-03-09 01:20:59 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 8926cd3d-457d-499e-a038-8de848f04f4a (ex6 (1).jpeg)
+2026-03-09 01:20:59 | INFO     | app.services.scheduler_service:stop_scheduler:64 | APScheduler shut down
+2026-03-09 01:20:59 | INFO     | app.main:lifespan:46 | 🛑 Vaultix shutting down
+2026-03-09 01:21:00 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-09 01:21:00 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-09 01:21:02 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-09 01:21:02 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-09 01:21:30 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: 47d99d42-7ee5-4d3f-9960-428cfefac6bd
+2026-03-09 01:22:01 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: 47d99d42-7ee5-4d3f-9960-428cfefac6bd
+2026-03-09 01:23:08 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 115a0e6c-4567-4210-bc64-ec40f558d2f8 (ex10.jpeg)
+2026-03-09 01:23:08 | INFO     | app.services.scheduler_service:stop_scheduler:64 | APScheduler shut down
+2026-03-09 01:23:08 | INFO     | app.main:lifespan:46 | 🛑 Vaultix shutting down
+2026-03-09 01:23:09 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-09 01:23:09 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-09 01:23:11 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-09 01:23:11 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-09 01:23:34 | INFO     | app.services.file_service:encrypt_and_store:55 | Image wrapped in password-protected ZIP: ex2.jpeg
+2026-03-09 01:23:34 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: ab7c6279-7fe5-42f8-aa4c-1e5b1d3da0e2 (ex2.jpeg)
+2026-03-09 01:23:49 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: ab7c6279-7fe5-42f8-aa4c-1e5b1d3da0e2
+2026-03-09 01:24:02 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 494e2f41-7df8-4989-b076-de7d91263390 (ex10.jpeg)
+2026-03-09 01:27:02 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 208da42e-4a6f-45c7-9793-99bd8236e59a (ex10.jpeg)
+2026-03-09 01:31:02 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: c1b88b2e-3009-4d6a-92f1-847dcc85898c (ex10.jpeg)
+2026-03-09 01:31:02 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 47d99d42-7ee5-4d3f-9960-428cfefac6bd (qnaforpdftesting (1).pdf)
+2026-03-09 01:33:06 | INFO     | app.services.file_service:encrypt_and_store:55 | Image wrapped in password-protected ZIP: ex2.jpeg
+2026-03-09 01:33:06 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: 8f9edb57-009e-4fab-89f3-edb7ff481b20 (ex2.jpeg)
+2026-03-09 01:33:25 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: 8f9edb57-009e-4fab-89f3-edb7ff481b20
+2026-03-09 01:36:10 | INFO     | app.services.file_service:encrypt_and_store:48 | PDF password protected: nda_agreement.pdf
+2026-03-09 01:36:10 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: ff49bab8-2aeb-47a5-81a4-54f7ad87c919 (nda_agreement.pdf)
+2026-03-09 01:36:28 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: ff49bab8-2aeb-47a5-81a4-54f7ad87c919
+2026-03-09 01:36:28 | INFO     | app.services.scheduler_service:stop_scheduler:64 | APScheduler shut down
+2026-03-09 01:36:28 | INFO     | app.main:lifespan:46 | 🛑 Vaultix shutting down
+2026-03-09 01:36:30 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-09 01:36:30 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-09 01:36:37 | INFO     | app.services.scheduler_service:stop_scheduler:64 | APScheduler shut down
+2026-03-09 01:36:37 | INFO     | app.main:lifespan:46 | 🛑 Vaultix shutting down
+2026-03-09 01:36:38 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-09 01:36:38 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-09 01:36:50 | INFO     | app.services.scheduler_service:stop_scheduler:64 | APScheduler shut down
+2026-03-09 01:36:50 | INFO     | app.main:lifespan:46 | 🛑 Vaultix shutting down
+2026-03-09 01:36:51 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-09 01:36:51 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-09 01:38:51 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: ab7c6279-7fe5-42f8-aa4c-1e5b1d3da0e2 (ex2.jpeg)
+2026-03-09 01:39:18 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: ff49bab8-2aeb-47a5-81a4-54f7ad87c919
+2026-03-09 01:40:12 | INFO     | app.services.file_service:encrypt_and_store:55 | Image wrapped in password-protected PDF: ex2.jpeg
+2026-03-09 01:40:13 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: 1b9c634d-88ef-4260-9597-d81adc6ac790 (ex2.jpeg)
+2026-03-09 01:40:25 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: 1b9c634d-88ef-4260-9597-d81adc6ac790
+2026-03-09 01:41:29 | INFO     | app.services.scheduler_service:stop_scheduler:64 | APScheduler shut down
+2026-03-09 01:41:29 | INFO     | app.main:lifespan:46 | 🛑 Vaultix shutting down
+2026-03-09 01:41:30 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-09 01:41:30 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-09 01:41:31 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-09 01:41:31 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-09 01:48:31 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 8f9edb57-009e-4fab-89f3-edb7ff481b20 (ex2.jpeg)
+2026-03-09 01:51:30 | INFO     | app.services.scheduler_service:stop_scheduler:64 | APScheduler shut down
+2026-03-09 01:51:30 | INFO     | app.main:lifespan:46 | 🛑 Vaultix shutting down
+2026-03-09 01:51:32 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-09 01:51:32 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-09 01:51:39 | INFO     | app.services.scheduler_service:stop_scheduler:64 | APScheduler shut down
+2026-03-09 01:51:39 | INFO     | app.main:lifespan:46 | 🛑 Vaultix shutting down
+2026-03-09 01:51:40 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-09 01:51:40 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-09 01:52:26 | INFO     | app.services.file_service:encrypt_and_store:55 | Image wrapped in password-protected PDF: ex2.jpeg
+2026-03-09 01:52:27 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: cef2d992-9a17-461f-972a-97ffb874b430 (ex2.jpeg)
+2026-03-09 01:52:32 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: ff49bab8-2aeb-47a5-81a4-54f7ad87c919 (nda_agreement.pdf)
+2026-03-09 01:52:39 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: cef2d992-9a17-461f-972a-97ffb874b430
+2026-03-09 01:53:32 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: ed62cf7d-d524-4060-be23-53a5c21d0291 (test_image.png)
+2026-03-09 01:55:32 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 1b9c634d-88ef-4260-9597-d81adc6ac790 (ex2.jpeg)
+2026-03-09 02:00:57 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-09 02:00:57 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-09 02:01:06 | INFO     | app.services.file_service:encrypt_and_store:55 | Image wrapped in password-protected PDF: ex2.jpeg
+2026-03-09 02:01:07 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: bd41512a-7284-4068-8dfa-b0b60516f5cb (ex2.jpeg)
+2026-03-09 02:01:18 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: bd41512a-7284-4068-8dfa-b0b60516f5cb
+2026-03-09 02:05:26 | INFO     | app.services.file_service:encrypt_and_store:48 | PDF password protected: sample_legal_agreement_test.pdf
+2026-03-09 02:05:26 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: a1395b65-ae5d-409e-8d8a-08878d8ea03e (sample_legal_agreement_test.pdf)
+2026-03-09 02:05:43 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: a1395b65-ae5d-409e-8d8a-08878d8ea03e
+2026-03-09 02:07:32 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: cef2d992-9a17-461f-972a-97ffb874b430 (ex2.jpeg)
+2026-03-09 02:09:11 | INFO     | app.services.file_service:encrypt_and_store:48 | PDF password protected: sample_legal_agreement_test.pdf
+2026-03-09 02:09:12 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: e2961ef3-5a1d-44fa-8de3-8c2dd093d5dc (sample_legal_agreement_test.pdf)
+2026-03-09 02:09:55 | INFO     | app.services.file_service:encrypt_and_store:55 | Image wrapped in password-protected PDF: ex6 (1).jpeg
+2026-03-09 02:09:55 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: 06c4d073-ed84-406a-8c34-d6bc310ece22 (ex6 (1).jpeg)
+2026-03-12 19:45:37 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-12 19:45:37 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-12 19:46:37 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 06591db1-765b-4f89-b63d-d604b933fe33 (test_token.png)
+2026-03-12 19:46:37 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: bd41512a-7284-4068-8dfa-b0b60516f5cb (ex2.jpeg)
+2026-03-12 19:46:37 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: a1395b65-ae5d-409e-8d8a-08878d8ea03e (sample_legal_agreement_test.pdf)
+2026-03-12 19:46:37 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: e2961ef3-5a1d-44fa-8de3-8c2dd093d5dc (sample_legal_agreement_test.pdf)
+2026-03-12 19:46:37 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 06c4d073-ed84-406a-8c34-d6bc310ece22 (ex6 (1).jpeg)
+2026-03-12 19:46:44 | INFO     | app.services.file_service:encrypt_and_store:48 | PDF password protected: qnaforpdftesting (1).pdf
+2026-03-12 19:46:45 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: ab00d8ff-2472-4fa6-a7c4-be5a888bd453 (qnaforpdftesting (1).pdf)
+2026-03-12 19:49:21 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: ab00d8ff-2472-4fa6-a7c4-be5a888bd453
+2026-03-24 16:37:51 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-24 16:37:51 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-24 16:38:52 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: ab00d8ff-2472-4fa6-a7c4-be5a888bd453 (qnaforpdftesting (1).pdf)
+2026-03-24 16:51:33 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-24 16:51:33 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-24 17:00:54 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-24 17:00:54 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-24 17:28:59 | INFO     | app.services.file_service:encrypt_and_store:48 | PDF password protected: qnaforpdftesting (1).pdf
+2026-03-24 17:29:01 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: 214af7f8-1f85-44d1-9c1b-d3dc3cff27e6 (qnaforpdftesting (1).pdf)
+2026-03-24 17:29:21 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: 214af7f8-1f85-44d1-9c1b-d3dc3cff27e6
+2026-03-24 17:44:54 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 214af7f8-1f85-44d1-9c1b-d3dc3cff27e6 (qnaforpdftesting (1).pdf)
+2026-03-24 20:00:44 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-24 20:00:44 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-24 20:01:32 | INFO     | app.services.file_service:encrypt_and_store:55 | Image wrapped in password-protected PDF: ex3.jpeg
+2026-03-24 20:01:34 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: 42a55938-c9c4-47b4-8cee-f4fdd4192799 (ex3.jpeg)
+2026-03-24 20:01:50 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: 42a55938-c9c4-47b4-8cee-f4fdd4192799
+2026-03-24 20:09:19 | INFO     | app.services.file_service:encrypt_and_store:48 | PDF password protected: test.pdf
+2026-03-24 20:09:19 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: 4d2c5adb-8287-4e1e-adfd-d8d70399770a (test.pdf)
+2026-03-24 20:09:21 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: 4d2c5adb-8287-4e1e-adfd-d8d70399770a
+2026-03-24 20:16:44 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 42a55938-c9c4-47b4-8cee-f4fdd4192799 (ex3.jpeg)
+2026-03-24 20:20:44 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 4a1c176c-49be-42a3-9b29-48b79cc9f96a (test.txt)
+2026-03-24 20:20:44 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: bfb427f1-768e-4f70-96b5-cebf69f79574 (test.png)
+2026-03-24 23:11:44 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 4d2c5adb-8287-4e1e-adfd-d8d70399770a (test.pdf)
+2026-03-24 23:11:44 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: ade9b864-785c-40f2-8e4d-02ce0757caee (test.txt)
+2026-03-24 23:11:44 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: a26488c4-7183-44e4-afb0-e9ce8b576ab1 (test.pdf)
+2026-03-24 23:11:44 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 36f8a983-0905-4405-be89-a24aed43fdbd (test.png)
+2026-03-24 23:11:44 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 7e19bddd-f2da-4139-8f48-c7468b2617fa (test.txt)
+2026-03-24 23:11:44 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 9dd81ced-01be-46c8-97d9-67e2815385fa (test.pdf)
+2026-03-24 23:11:44 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: f2ed8e08-28bc-4e41-8bf4-83772c5e6276 (test.png)
+2026-03-24 23:11:44 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 9694677f-60ea-407b-b353-266dd50d0ea4 (test.jpg)
+2026-03-24 23:11:44 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: f1f0063d-531b-4eff-8e28-32cb1c596963 (test_image.png)
+2026-03-24 23:13:16 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-24 23:13:16 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-24 23:13:33 | INFO     | app.services.file_service:encrypt_and_store:55 | Image wrapped in password-protected PDF: ex3.jpeg
+2026-03-24 23:13:34 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: 0f51797b-4597-4a7e-b9a8-0ddad72ec62b (ex3.jpeg)
+2026-03-24 23:13:48 | INFO     | app.services.file_service:encrypt_and_store:48 | PDF password protected: nda_agreement.pdf
+2026-03-24 23:13:50 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: 12d10d8a-26d7-49f5-bc84-52c636176cfe (nda_agreement.pdf)
+2026-03-24 23:14:03 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: 12d10d8a-26d7-49f5-bc84-52c636176cfe
+2026-03-24 23:21:20 | INFO     | app.services.scheduler_service:stop_scheduler:64 | APScheduler shut down
+2026-03-24 23:21:20 | INFO     | app.main:lifespan:46 | 🛑 Vaultix shutting down
+2026-03-24 23:21:22 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-24 23:21:23 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-24 23:22:51 | INFO     | app.services.file_service:encrypt_and_store:48 | PDF password protected: nda_agreement.pdf
+2026-03-24 23:22:54 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: 0d7f1d57-ec7b-4666-9449-5a80ebec04b1 (nda_agreement.pdf)
+2026-03-24 23:23:08 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: 0d7f1d57-ec7b-4666-9449-5a80ebec04b1
+2026-03-24 23:29:08 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-24 23:29:08 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-24 23:30:05 | INFO     | app.services.file_service:encrypt_and_store:55 | Image wrapped in password-protected PDF: photo.png
+2026-03-24 23:30:05 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: 9db7a0e3-d436-4393-bfe2-b2b81433c0aa (photo.png)
+2026-03-24 23:30:08 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 0f51797b-4597-4a7e-b9a8-0ddad72ec62b (ex3.jpeg)
+2026-03-24 23:30:08 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 12d10d8a-26d7-49f5-bc84-52c636176cfe (nda_agreement.pdf)
+2026-03-24 23:30:27 | INFO     | app.services.file_service:encrypt_and_store:55 | Image wrapped in password-protected PDF: photo.png
+2026-03-24 23:30:27 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: e79af454-815d-43e4-b8ae-b2e77cc63727 (photo.png)
+2026-03-24 23:30:34 | INFO     | app.services.file_service:encrypt_and_store:48 | PDF password protected: report.pdf
+2026-03-24 23:30:34 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: 3e4204ac-6a9d-49cc-967e-be374cd4826f (report.pdf)
+2026-03-24 23:33:19 | INFO     | app.services.file_service:encrypt_and_store:55 | Image wrapped in password-protected PDF: photo.png
+2026-03-24 23:33:20 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: d095524f-078f-4435-b0a8-caeb39c1bdc1 (photo.png)
+2026-03-24 23:36:08 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: d317ca8f-82a4-449c-b4e7-74b1edc00bf5 (test_photo.png)
+2026-03-24 23:36:08 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 8c47ab3e-fd36-4c88-b83b-c93b5e6efbed (report.pdf)
+2026-03-24 23:37:08 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: dec724ab-9d06-4de2-85f8-0190f0a8f8f4 (test_photo.png)
+2026-03-24 23:37:08 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 923f166d-86ed-40ee-9a83-43dd65018304 (vacation.jpg)
+2026-03-24 23:37:08 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 81213ba6-b0cb-465f-8035-c20484be1ac0 (report.pdf)
+2026-03-24 23:37:08 | INFO     | app.services.scheduler_service:stop_scheduler:64 | APScheduler shut down
+2026-03-24 23:37:08 | INFO     | app.main:lifespan:46 | 🛑 Vaultix shutting down
+2026-03-24 23:37:11 | INFO     | app.main:lifespan:41 | 🚀 Vaultix v1.0.0 starting up
+2026-03-24 23:37:11 | INFO     | app.services.scheduler_service:start_scheduler:58 | APScheduler started — expired-file cleanup every 60 s
+2026-03-24 23:38:11 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 0d7f1d57-ec7b-4666-9449-5a80ebec04b1 (nda_agreement.pdf)
+2026-03-24 23:38:27 | INFO     | app.services.file_service:encrypt_and_store:55 | Image wrapped in password-protected PDF: vacation_photo.png
+2026-03-24 23:38:27 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: 203fe159-2e23-4db0-83a5-5fbd52cf2b94 (vacation_photo.png)
+2026-03-24 23:38:30 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: 203fe159-2e23-4db0-83a5-5fbd52cf2b94
+2026-03-24 23:38:32 | INFO     | app.services.file_service:encrypt_and_store:48 | PDF password protected: contract.pdf
+2026-03-24 23:38:32 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: 9c3be15b-8f9d-4644-a1b1-9e123548c5f5 (contract.pdf)
+2026-03-24 23:38:34 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: 9c3be15b-8f9d-4644-a1b1-9e123548c5f5
+2026-03-24 23:39:46 | INFO     | app.services.file_service:encrypt_and_store:48 | PDF password protected: nda_agreement.pdf
+2026-03-24 23:39:47 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: 919e97f6-fdf8-475e-ac1b-afd1aefd3d63 (nda_agreement.pdf)
+2026-03-24 23:39:59 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: 919e97f6-fdf8-475e-ac1b-afd1aefd3d63
+2026-03-24 23:41:25 | INFO     | app.services.file_service:encrypt_and_store:48 | PDF password protected: UNIT-2.pdf
+2026-03-24 23:41:26 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: 6e87e589-02f0-4763-b55c-5512406d83f5 (UNIT-2.pdf)
+2026-03-24 23:41:59 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: 6e87e589-02f0-4763-b55c-5512406d83f5
+2026-03-24 23:45:11 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 9db7a0e3-d436-4393-bfe2-b2b81433c0aa (photo.png)
+2026-03-24 23:46:11 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: e79af454-815d-43e4-b8ae-b2e77cc63727 (photo.png)
+2026-03-24 23:46:11 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 3e4204ac-6a9d-49cc-967e-be374cd4826f (report.pdf)
+2026-03-24 23:49:11 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: d095524f-078f-4435-b0a8-caeb39c1bdc1 (photo.png)
+2026-03-24 23:53:21 | INFO     | app.services.file_service:encrypt_and_store:55 | Image wrapped in password-protected PDF: ex4.jpeg
+2026-03-24 23:53:21 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: 6df63de8-411c-43f3-982d-9a6e20ee533b (ex4.jpeg)
+2026-03-24 23:53:35 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: 6df63de8-411c-43f3-982d-9a6e20ee533b
+2026-03-24 23:54:11 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 203fe159-2e23-4db0-83a5-5fbd52cf2b94 (vacation_photo.png)
+2026-03-24 23:54:11 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 9c3be15b-8f9d-4644-a1b1-9e123548c5f5 (contract.pdf)
+2026-03-24 23:55:11 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 919e97f6-fdf8-475e-ac1b-afd1aefd3d63 (nda_agreement.pdf)
+2026-03-24 23:57:11 | INFO     | app.services.scheduler_service:_cleanup_expired_files:41 | Auto-deleted expired file: 6e87e589-02f0-4763-b55c-5512406d83f5 (UNIT-2.pdf)
+2026-03-25 00:07:14 | INFO     | app.services.scheduler_service:stop_scheduler:64 | APScheduler shut down
+2026-03-25 00:07:14 | INFO     | app.main:lifespan:46 | 🛑 Vaultix shutting down
+2026-03-25 00:07:18 | INFO     | app.main:lifespan:42 | 🚀 Vaultix v1.0.0 starting up
+2026-03-25 00:07:18 | INFO     | app.services.scheduler_service:start_scheduler:82 | APScheduler started — expired-file cleanup every 60 s
+2026-03-25 00:07:45 | INFO     | app.main:lifespan:42 | 🚀 Vaultix v1.0.0 starting up
+2026-03-25 00:07:45 | INFO     | app.services.scheduler_service:start_scheduler:82 | APScheduler started — expired-file cleanup every 60 s
+2026-03-25 00:08:45 | INFO     | app.services.scheduler_service:_cleanup_expired_files:44 | Auto-deleted expired file: 6df63de8-411c-43f3-982d-9a6e20ee533b (ex4.jpeg)
+2026-03-25 00:08:45 | INFO     | app.services.scheduler_service:_cleanup_expired_files:68 | Cleaned up 13 expired/used download token(s)
+2026-03-25 00:10:39 | INFO     | app.services.file_service:encrypt_and_store:48 | PDF password protected: UNIT-2.pdf
+2026-03-25 00:10:42 | INFO     | app.services.file_service:encrypt_and_store:92 | Encrypted and stored: 7295131b-a557-45ed-956d-fcc9819fe020 (UNIT-2.pdf)
+2026-03-25 00:10:56 | INFO     | app.services.file_service:decrypt_and_return:156 | Decrypted and served: 7295131b-a557-45ed-956d-fcc9819fe020
+2026-03-25 00:11:45 | INFO     | app.services.scheduler_service:_cleanup_expired_files:68 | Cleaned up 1 expired/used download token(s)
